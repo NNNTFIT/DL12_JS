@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+.box{
+    width: 50%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s ease;
+    gap: 30px;
+    flex-direction: column;
+    overflow: hidden;
+}
+.left{
+    background-color: rgba(111,100,225,0.8);
+}
+.right{
+    background-color: rgba(40,40,40,0.9);
+}
+.box:hover{
+    width: 80%;
+}
+.box h1{
+    font-size: 60px;
+    color: white;
+    font-weight: bold;
+}
+.box button{
+    width: 100%;
+    max-width: 150px;
+    min-height: 60px;
+    background-color: transparent;
+    border: 3px solid white;
+    color: white;
+}
+.box img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1; 
+    z-index: -1;
+    transition: all 0.5s ease;
+    transition-delay: 550ms;
+}
+.box:hover img{
+    transform: scale(1.1);
+}
+.box:hover .hehe{
+    transform: scale(1);
+}
